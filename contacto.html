@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Spa Serenidad</title>
+  <meta name="description" content="Reservá tu turno en Spa Serenidad. Escribinos por WhatsApp, teléfono o formulario. Estamos en Palermo, Buenos Aires." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">Spa <span>Serenidad</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+    <a href="#reservar" class="nav-cta">Reservar</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú"><i data-lucide="menu"></i></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Contacto</span>
+    <h1>Reservá tu momento de calma</h1>
+    <p>Escribinos por WhatsApp, teléfono o formulario. Te respondemos a la brevedad.</p>
+  </div>
+</section>
+
+<section class="section" id="reservar">
+  <div class="container">
+    <div class="contact-grid">
+
+      <aside class="contact-info">
+        <h3>Información</h3>
+        <div class="contact-list">
+          <div class="item">
+            <div class="icon-wrap"><i data-lucide="map-pin"></i></div>
+            <div>
+              <strong>Dirección</strong>
+              <span>Av. Ejemplo 123, Palermo, Buenos Aires</span>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon-wrap"><i data-lucide="phone"></i></div>
+            <div>
+              <strong>Teléfono</strong>
+              <span><a href="tel:+541112345678">+54 11 1234-5678</a></span>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon-wrap"><i data-lucide="mail"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span><a href="mailto:hola@spaserenidad.com">hola@spaserenidad.com</a></span>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon-wrap"><i data-lucide="clock"></i></div>
+            <div>
+              <strong>Horarios</strong>
+              <span>Lun a Sáb · 9:00 – 20:00<br>Domingos cerrado</span>
+            </div>
+          </div>
+          <div class="item">
+            <div class="icon-wrap"><i data-lucide="message-circle"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span><a href="https://wa.me/541112345678?text=Hola,%20quiero%20reservar%20un%20turno" target="_blank" rel="noopener">Escribinos ahora</a></span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-social">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        </div>
+      </aside>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Reservá tu turno</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" placeholder="+54 11 ..." />
+          </div>
+          <div class="form-group">
+            <label for="servicio">Servicio</label>
+            <select id="servicio" name="servicio">
+              <option value="">Elegí un servicio</option>
+              <option>Masaje con piedras calientes</option>
+              <option>Limpieza facial profunda</option>
+              <option>Manicura y pedicura spa</option>
+              <option>Tratamiento anti-edad</option>
+              <option>Aromaterapia descontracturante</option>
+              <option>Depilación con cera tibia</option>
+              <option>Ritual corporal exfoliante</option>
+              <option>Tratamiento capilar nutritivo</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Contanos qué día y horario preferís, o cualquier duda"></textarea>
+        </div>
+        <button type="submit" class="btn">Enviar mensaje <i data-lucide="send"></i></button>
+        <div class="form-message" id="formMessage"></div>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" style="padding-top:0;">
+  <div class="container">
+    <div style="border-radius:8px;overflow:hidden;box-shadow:var(--sombra);aspect-ratio:16/7;min-height:300px;">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-58.450%2C-34.595%2C-58.405%2C-34.565&layer=mapnik"
+        style="border:0;width:100%;height:100%;"
+        loading="lazy"
+        title="Ubicación Spa Serenidad">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">Spa <span>Serenidad</span></span>
+        <p>Un refugio de belleza y bienestar en el corazón de Palermo. Productos orgánicos, ambiente silencioso y atención personalizada.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><i data-lucide="map-pin"></i> Av. Ejemplo 123, Palermo, Buenos Aires</li>
+          <li><i data-lucide="phone"></i> <a href="tel:+541112345678">+54 11 1234-5678</a></li>
+          <li><i data-lucide="mail"></i> <a href="mailto:hola@spaserenidad.com">hola@spaserenidad.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Spa Serenidad. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spa Serenidad | Spa de belleza en Palermo, Buenos Aires</title>
+  <meta name="description" content="Spa de belleza en Palermo con productos orgánicos certificados, ambiente silencioso y tratamientos faciales y masajes relajantes. Reserva tu primera visita con 20% OFF." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">Spa <span>Serenidad</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <a href="contacto.html#reservar" class="nav-cta">Reservar</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+      <i data-lucide="menu"></i>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-content">
+    <span class="eyebrow" style="color:#e7dfd1;">Spa de belleza · Palermo, Buenos Aires</span>
+    <h1>Tu momento de calma empieza aquí</h1>
+    <p class="sub">Un refugio de belleza y bienestar donde cada tratamiento está diseñado para que vuelvas a sentirte en equilibrio.</p>
+    <div class="hero-actions">
+      <a href="contacto.html#reservar" class="btn">Reserva tu primera visita — 20% OFF <i data-lucide="arrow-right"></i></a>
+      <a href="servicios.html" class="btn btn-outline">Ver servicios</a>
+    </div>
+    <div class="hero-note">
+      <span><i data-lucide="volume-x"></i> Ambiente silencioso</span>
+      <span><i data-lucide="leaf"></i> Productos orgánicos</span>
+      <span><i data-lucide="heart-handshake"></i> Atención personalizada</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sobre">
+  <div class="container about-grid">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=80" alt="Interior del Spa Serenidad" loading="lazy" />
+    </div>
+    <div class="about-text">
+      <span class="eyebrow">Sobre nosotros</span>
+      <h2>Un lugar para volver a ti</h2>
+      <div class="divider divider-left"></div>
+      <p>En <strong>Spa Serenidad</strong> creemos que cuidarte no es un lujo, sino una necesidad. Creamos un espacio libre de pantallas y ruido, con aromas suaves, luz cálida y un equipo que escucha antes de tratar.</p>
+      <p>Usamos productos orgánicos certificados y protocolos personalizados para que cada visita sea una pausa real en tu día.</p>
+      <p class="about-highlight">Más que un spa: un lugar para volver a ti.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="servicios">
+  <div class="container center">
+    <span class="eyebrow">Nuestros tratamientos</span>
+    <h2>Servicios pensados para tu bienestar</h2>
+    <div class="divider"></div>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="icon-wrap"><i data-lucide="flower-2" class="icon-md"></i></div>
+        <h3>Masaje con piedras calientes</h3>
+        <p>Libera tensiones profundas con piedras volcánicas tibias y aceites esenciales orgánicos.</p>
+        <div class="service-meta">
+          <span><i data-lucide="clock"></i> 75 min</span>
+          <span><i data-lucide="tag"></i> $18.000</span>
+        </div>
+      </article>
+      <article class="service-card reveal">
+        <div class="icon-wrap"><i data-lucide="sparkles" class="icon-md"></i></div>
+        <h3>Limpieza facial profunda</h3>
+        <p>Devuelve luminosidad y frescura a tu piel con una limpieza adaptada a tu tipo de piel.</p>
+        <div class="service-meta">
+          <span><i data-lucide="clock"></i> 60 min</span>
+          <span><i data-lucide="tag"></i> $12.000</span>
+        </div>
+      </article>
+      <article class="service-card reveal">
+        <div class="icon-wrap"><i data-lucide="hand" class="icon-md"></i></div>
+        <h3>Manicura y pedicura spa</h3>
+        <p>Manos y pies cuidados con exfoliación, hidratación intensa y esmaltado de larga duración.</p>
+        <div class="service-meta">
+          <span><i data-lucide="clock"></i> 90 min</span>
+          <span><i data-lucide="tag"></i> $10.500</span>
+        </div>
+      </article>
+      <article class="service-card reveal">
+        <div class="icon-wrap"><i data-lucide="shield" class="icon-md"></i></div>
+        <h3>Tratamiento anti-edad</h3>
+        <p>Estimula la firmeza y el brillo natural con activos suaves y masaje facial lifting.</p>
+        <div class="service-meta">
+          <span><i data-lucide="clock"></i> 60 min</span>
+          <span><i data-lucide="tag"></i> $15.500</span>
+        </div>
+      </article>
+    </div>
+
+    <div style="margin-top:3rem;">
+      <a href="servicios.html" class="btn btn-dark">Ver todos los servicios <i data-lucide="arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="beneficios">
+  <div class="container center">
+    <span class="eyebrow">Por qué elegirnos</span>
+    <h2>Tres razones para regalarte una pausa</h2>
+    <div class="divider"></div>
+    <div class="benefits-grid">
+      <div class="benefit reveal">
+        <div class="icon-wrap"><i data-lucide="leaf"></i></div>
+        <h3>Productos orgánicos certificados</h3>
+        <p>Cuidamos tu piel y el medio ambiente con fórmulas limpias y respetuosas.</p>
+      </div>
+      <div class="benefit reveal">
+        <div class="icon-wrap"><i data-lucide="volume-x"></i></div>
+        <h3>Ambiente 100% silencioso</h3>
+        <p>Un espacio libre de pantallas y notificaciones, pensado para desconectar de verdad.</p>
+      </div>
+      <div class="benefit reveal">
+        <div class="icon-wrap"><i data-lucide="heart-handshake"></i></div>
+        <h3>Atención personalizada</h3>
+        <p>Cada tratamiento se adapta a tu piel, tus necesidades y tu ritmo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="testimonios">
+  <div class="container center">
+    <span class="eyebrow">Lo que dicen nuestras clientas</span>
+    <h2>Experiencias reales</h2>
+    <div class="divider"></div>
+    <div class="testimonials">
+      <article class="testimonial reveal">
+        <div class="stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </div>
+        <p>Llegué agotada después del trabajo y salí como nueva. El masaje con piedras calientes fue increíble, y el silencio del lugar es otro nivel.</p>
+        <span class="author">— María L.</span>
+      </article>
+      <article class="testimonial reveal">
+        <div class="stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </div>
+        <p>Me hice la limpieza facial profunda y se nota muchísimo. Me explicaron todo con paciencia y usaron productos orgánicos. Ya reservé mi segunda visita.</p>
+        <span class="author">— Carla G.</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container center">
+    <span class="eyebrow">Preguntas frecuentes</span>
+    <h2>Resolvemos tus dudas</h2>
+    <div class="divider"></div>
+    <div class="faq-list" style="text-align:left;">
+      <details class="faq-item">
+        <summary>¿Cómo puedo cancelar o reprogramar mi turno? <i data-lucide="plus" class="plus"></i></summary>
+        <div class="faq-answer">Puedes cancelar o reprogramar sin costo hasta 24 horas antes de tu cita. Después de ese plazo, se cobra el 50% del servicio.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Qué debo llevar a mi primera visita? <i data-lucide="plus" class="plus"></i></summary>
+        <div class="faq-answer">Solo ropa cómoda y ganas de relajarte. Nosotros te damos toalla, bata y todo lo necesario para el tratamiento.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Tienen estacionamiento? <i data-lucide="plus" class="plus"></i></summary>
+        <div class="faq-answer">Sí, contamos con estacionamiento privado para clientes y también estamos a pocas cuadras de la estación de subte.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Puedo regalar una sesión? <i data-lucide="plus" class="plus"></i></summary>
+        <div class="faq-answer">Sí, tenemos gift cards disponibles por cualquier servicio o monto. Escríbenos por WhatsApp y te enviamos el voucher digital.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final" id="reservar">
+  <div class="container">
+    <span class="eyebrow">Reserva hoy</span>
+    <h2>Regálate una pausa.<br>Tu piel y tu mente lo van a notar.</h2>
+    <p>Reserva hoy y obtén <strong>20% de descuento</strong> en tu primera visita.</p>
+    <a href="contacto.html#reservar" class="btn">Reservar mi turno ahora <i data-lucide="arrow-right"></i></a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">Spa <span>Serenidad</span></span>
+        <p>Un refugio de belleza y bienestar en el corazón de Palermo. Productos orgánicos, ambiente silencioso y atención personalizada.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><i data-lucide="map-pin"></i> Av. Ejemplo 123, Palermo, Buenos Aires</li>
+          <li><i data-lucide="phone"></i> <a href="tel:+541112345678">+54 11 1234-5678</a></li>
+          <li><i data-lucide="mail"></i> <a href="mailto:hola@spaserenidad.com">hola@spaserenidad.com</a></li>
+          <li><i data-lucide="clock"></i> Lun a Sáb · 9:00 – 20:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Spa Serenidad. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
